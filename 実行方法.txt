@@ -1,0 +1,7 @@
+コマンドプロンプトで↓を実行
+
+cd /d C:\unco\デスクトップ\NecoLang\NecoLang(NyancoLangがあるパス)
+
+dirと入力して、READMEなどが表示されたら、
+
+py neco.py examples\code.neco(コードが記述されているファイル)を入力
